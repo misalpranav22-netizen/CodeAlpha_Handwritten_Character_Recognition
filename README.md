@@ -57,10 +57,15 @@ The project uses the MNIST handwritten digit dataset.
 
 ## Model Performance
 
-- Training Accuracy: 99.25%
-- Validation Accuracy: 99.23%
-- Test Accuracy: 99.25%
-- Test Loss: 0.0262
+| Metric | Result |
+|---|---:|
+| Training Accuracy | 99.25% |
+| Validation Accuracy | 99.23% |
+| Test Accuracy | 99.25% |
+| Test Loss | 0.0262 |
+
+The CNN achieved 99.25% test accuracy on the MNIST dataset after five training epochs.
+
 
 ## Prediction Demo
 
@@ -72,12 +77,34 @@ Example:
 - True Digit: 0
 - Confidence: 100.00%
 
-## Project Files
+## Project Structure
 
-- CodeAlpha_Handwritten_Character_Recognition.ipynb
-- handwritten_character_cnn.keras
-- requirements.txt
-- README.md
+```text
+CodeAlpha_Handwritten_Character_Recognition/
+├── CodeAlpha_Handwritten_Character_Recognition.ipynb
+├── handwritten_character_cnn.keras
+├── requirements.txt
+└── README.md
+```
+## Installation and Usage
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/misalpranav22-netizen/CodeAlpha_Handwritten_Character_Recognition.git
+```
+
+2. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Open the project notebook using Jupyter Notebook or Google Colab.
+
+4. Execute the notebook cells to train, evaluate and test the CNN model.
+
+
 
 ## Internship
 
