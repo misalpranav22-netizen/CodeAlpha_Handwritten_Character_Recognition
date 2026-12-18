@@ -88,21 +88,23 @@ CodeAlpha_Handwritten_Character_Recognition/
 ```
 ## Installation and Usage
 
-1. Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/misalpranav22-netizen/CodeAlpha_Handwritten_Character_Recognition.git
+cd CodeAlpha_Handwritten_Character_Recognition
 ```
 
-2. Install the required dependencies:
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Open the project notebook using Jupyter Notebook or Google Colab.
+### 3. Run the project
 
-4. Execute the notebook cells to train, evaluate and test the CNN model.
+- Open the notebook using Jupyter Notebook or Google Colab.
+- Execute the notebook cells to train, evaluate and test the CNN model.
 
 
 
